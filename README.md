@@ -1,7 +1,20 @@
-# AETHERIUM PACK — Client UI Engine
+# AETHERIUM-PACK
 
-Mod cliente Fabric 1.21.4 / Java 21. Motor visual para las pantallas fullscreen de AETHERIUM, fichas de contenido y adaptación a distintas resoluciones.
+**Este repositorio NO es un resource pack de texturas de Minecraft.**
 
-Incluye dos espacios separados: menú de jugador y panel exclusivo del Arquitecto. Navegación jerárquica, breadcrumbs, volver/cerrar y fichas con retratos estilo Minecraft 3D. Las acciones reales se validan en el servidor.
+Es un mod cliente Fabric 1.21.4 que funciona como motor visual compartido para las interfaces AETHERIUM:
+- Dibujo de paneles y botones gráficos personalizados.
+- Primitivas visuales reutilizables para IMAGENES y GUI-MOD.
+- Base para temas, escalado, estados hover/seleccionado y adaptadores de pantallas.
+- No contiene menús de jugador completos ni autoridad de servidor.
 
-Ver `docs/UI-SPEC.md`.
+## Diferencia con un resource pack
+Un resource pack independiente para nuevos bloques, minerales, maderas, modelos y sonidos será otro proyecto. No debe mezclarse con este motor de interfaz.
+
+## Compatibilidad
+- Minecraft 1.21.4
+- Fabric Loader 0.16.10+
+- Java 21
+- Fabric API 0.119.2+1.21.4
+
+Versión actual: `0.1.0`.
