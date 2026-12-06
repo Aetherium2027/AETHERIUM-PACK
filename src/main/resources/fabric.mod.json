@@ -1,0 +1,6 @@
+{
+ "schemaVersion":1,"id":"aetherium_pack","version":"${version}","name":"AETHERIUM Pack Engine",
+ "description":"Client-side rendering and vanilla screen adapter foundation for AETHERIUM.","authors":["Aetherium2027"],"environment":"client",
+ "entrypoints":{"client":["com.aetherium.pack.AetheriumPackClient"]},
+ "depends":{"fabricloader":">=0.16.10","minecraft":"~1.21.4","java":">=21","fabric-api":"*"}
+}
