@@ -11,6 +11,6 @@ public final class AetheriumPackClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        LOGGER.info("AETHERIUM Pack 0.1.0 rendering primitives registered.");
+        LOGGER.info("AETHERIUM Pack 0.1.2 rendering primitives registered.");
     }
 }
