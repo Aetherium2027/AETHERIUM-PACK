@@ -5,7 +5,8 @@
 Es un mod cliente Fabric 1.21.4 que funciona como motor visual compartido para las interfaces AETHERIUM:
 - Dibujo de paneles y botones gráficos personalizados.
 - Primitivas visuales reutilizables para IMAGENES y GUI-MOD.
-- Base para temas, escalado, estados hover/seleccionado y adaptadores de pantallas.
+- Base para temas, escalado y estados hover/seleccionado/deshabilitado.
+- Paneles con 95% de opacidad y botones con etiquetas centradas cuando caben.
 - No contiene menús de jugador completos ni autoridad de servidor.
 
 ## Diferencia con un resource pack
@@ -17,4 +18,4 @@ Un resource pack independiente para nuevos bloques, minerales, maderas, modelos 
 - Java 21
 - Fabric API 0.119.2+1.21.4
 
-Versión actual: `0.1.0`.
+Versión actual: `0.1.1`.
