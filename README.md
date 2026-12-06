@@ -20,4 +20,6 @@ Un resource pack independiente para nuevos bloques, minerales, maderas, modelos 
 - Java 21
 - Fabric API 0.119.2+1.21.4
 
-Versión actual: `0.1.2`.
+Versión actual: `0.1.3`.
+
+IMAGENES integra el renderizador mediante un adaptador opcional. GUI-MOD coordina las pantallas y no requiere que PACK esté instalado para abrir sus rutas.
