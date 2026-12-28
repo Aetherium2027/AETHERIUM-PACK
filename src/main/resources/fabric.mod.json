@@ -3,5 +3,5 @@
  "description":"Client-side rendering and vanilla screen adapter foundation for AETHERIUM.","authors":["Aetherium2027"],"environment":"client",
  "entrypoints":{"client":["com.aetherium.pack.AetheriumPackClient"]},
  "suggests":{"aetherium_imagenes":"*","aetherium_gui_mod":"*"},
- "depends":{"fabricloader":">=0.16.10","minecraft":"~1.21.4","java":">=21","fabric-api":"*"}
+ "depends":{"fabricloader":">=0.20.1","minecraft":"~26.4","java":">=25","fabric-api":"*"}
 }
