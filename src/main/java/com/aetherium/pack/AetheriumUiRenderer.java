@@ -1,7 +1,7 @@
 package com.aetherium.pack;
 
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 
 /** Shared drawing primitives for AETHERIUM's custom, non-inventory interfaces. */
@@ -10,7 +10,7 @@ public final class AetheriumUiRenderer {
     private AetheriumUiRenderer() {}
 
     /** Opaque shared panel surface (95% alpha) with a consistent metallic frame. */
-    public static void panel(GuiGraphics context, int x, int y, int width, int height) {
+    public static void panel(GuiGraphicsExtractor context, int x, int y, int width, int height) {
         if (width <= 0 || height <= 0) return;
         context.fill(x, y, x + width, y + height, 0xF2151728);
         context.fill(x, y, x + width, y + 2, 0xFF9A8051);
@@ -20,7 +20,7 @@ public final class AetheriumUiRenderer {
     }
 
     /** Backwards-compatible enabled button API used by existing IMAGENES builds. */
-    public static boolean button(GuiGraphics context, Font textRenderer,
+    public static boolean button(GuiGraphicsExtractor context, Font textRenderer,
                                 int x, int y, int width, int height, Component label,
                                 boolean selected, int mouseX, int mouseY) {
         return button(context, textRenderer, x, y, width, height, label,
@@ -28,7 +28,7 @@ public final class AetheriumUiRenderer {
     }
 
     /** Draws a custom button with explicit enabled/disabled and hover/selected states. */
-    public static boolean button(GuiGraphics context, Font textRenderer,
+    public static boolean button(GuiGraphicsExtractor context, Font textRenderer,
                                 int x, int y, int width, int height, Component label,
                                 boolean selected, boolean enabled, int mouseX, int mouseY) {
         if (width <= 0 || height <= 0) return false;
@@ -48,7 +48,7 @@ public final class AetheriumUiRenderer {
         int labelWidth = textRenderer.width(label);
         int labelX = labelWidth <= width - 24
                 ? x + (width - labelWidth) / 2 : x + 12;
-        context.drawString(textRenderer, label, labelX,
+        context.text(textRenderer, label, labelX,
                 y + height / 2 - 4, textColor);
         return hovered;
     }
