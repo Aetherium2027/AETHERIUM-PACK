@@ -2,7 +2,7 @@
 
 **Este repositorio NO es un resource pack de texturas de Minecraft.**
 
-Es un mod cliente Fabric 1.21.4 / Java 21 que funciona como motor gráfico compartido para las interfaces AETHERIUM:
+Es un mod cliente Fabric 26.4.1 / Java 25 que funciona como motor gráfico compartido para las interfaces AETHERIUM:
 - Paneles personalizados con opacidad mínima del 95%.
 - Botones con estados normal, hover, seleccionado y deshabilitado.
 - Etiquetas centradas cuando caben, con margen seguro para textos largos.
@@ -15,10 +15,10 @@ No contiene menús completos ni autoridad de servidor. Las acciones y permisos p
 Un resource pack independiente para nuevos bloques, minerales, maderas, modelos y sonidos será otro proyecto. No debe mezclarse con este motor de interfaz.
 
 ## Compatibilidad
-- Minecraft 1.21.4
+- Minecraft 26.4.1
 - Fabric Loader 0.16.10+
-- Java 21
-- Fabric API 0.119.2+1.21.4
+- Java 25
+- Fabric API 0.119.2+26.4.1
 
 Versión actual: `0.1.3`.
 
