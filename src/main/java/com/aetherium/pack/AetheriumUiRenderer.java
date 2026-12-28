@@ -1,8 +1,8 @@
 package com.aetherium.pack;
 
-import net.minecraft.client.font.TextRenderer;
-import net.minecraft.client.gui.DrawContext;
-import net.minecraft.text.Text;
+import net.minecraft.client.gui.Font;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.network.chat.Component;
 
 /** Shared drawing primitives for AETHERIUM's custom, non-inventory interfaces. */
 public final class AetheriumUiRenderer {
@@ -10,7 +10,7 @@ public final class AetheriumUiRenderer {
     private AetheriumUiRenderer() {}
 
     /** Opaque shared panel surface (95% alpha) with a consistent metallic frame. */
-    public static void panel(DrawContext context, int x, int y, int width, int height) {
+    public static void panel(GuiGraphics context, int x, int y, int width, int height) {
         if (width <= 0 || height <= 0) return;
         context.fill(x, y, x + width, y + height, 0xF2151728);
         context.fill(x, y, x + width, y + 2, 0xFF9A8051);
@@ -20,16 +20,16 @@ public final class AetheriumUiRenderer {
     }
 
     /** Backwards-compatible enabled button API used by existing IMAGENES builds. */
-    public static boolean button(DrawContext context, TextRenderer textRenderer,
-                                int x, int y, int width, int height, Text label,
+    public static boolean button(GuiGraphics context, Font textRenderer,
+                                int x, int y, int width, int height, Component label,
                                 boolean selected, int mouseX, int mouseY) {
         return button(context, textRenderer, x, y, width, height, label,
                 selected, true, mouseX, mouseY);
     }
 
     /** Draws a custom button with explicit enabled/disabled and hover/selected states. */
-    public static boolean button(DrawContext context, TextRenderer textRenderer,
-                                int x, int y, int width, int height, Text label,
+    public static boolean button(GuiGraphics context, Font textRenderer,
+                                int x, int y, int width, int height, Component label,
                                 boolean selected, boolean enabled, int mouseX, int mouseY) {
         if (width <= 0 || height <= 0) return false;
         boolean hovered = enabled && mouseX >= x && mouseX <= x + width
@@ -45,10 +45,10 @@ public final class AetheriumUiRenderer {
         context.fill(x, y + height - 2, x + width, y + height, edge);
         context.fill(x, y, x + 2, y + height, edge);
         context.fill(x + width - 2, y, x + width, y + height, edge);
-        int labelWidth = textRenderer.getWidth(label);
+        int labelWidth = textRenderer.width(label);
         int labelX = labelWidth <= width - 24
                 ? x + (width - labelWidth) / 2 : x + 12;
-        context.drawTextWithShadow(textRenderer, label, labelX,
+        context.drawString(textRenderer, label, labelX,
                 y + height / 2 - 4, textColor);
         return hovered;
     }
